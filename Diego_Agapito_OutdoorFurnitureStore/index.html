@@ -1,0 +1,144 @@
+<!-- 
+ The Doctype tells the browser "this a modern HTML page." It is not a tag that shows anything. Without it, the browser may guess and draw the page the old-fashioned way.-->
+<!doctype html>
+<!-- a tag is a label in angle brackets that tells the browser what something is. The Html tag is the big box that holds the whole page. Lang= "en" is an attribute (extra info inside a tag) that says the page is in English, which helps readers pronounce words correctly.
+ -->
+<html lang="en">
+  <!-- The head is the behind the scenes part of the page. Nothing in here shows up on the page itself. It holds settings, the tab title, and the link to our CSS file
+   -->
+  <head>
+    <!--
+    meta means info about the page. charset= "utf-8" tells the browser with alphabet to use, so letters, symbols like the copyright sign, and emojis display correctly instead of strange boxes.
+    -->
+    <meta charset="UTF-8" />
+    <!--
+    The viewpoint is the visible area of the screen. This line tells phones: "make the page as wide as your screen and do not zoom out." Without it, phones show a tiny, shrunk-down desktop page.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+    The title is the text on the browser tab and in bookmarks. It does NOT appear on the page itself. The Opening tag (<title>) starts it, and the closing tag (</title>) ends it.
+    -->
+    <title>Home | Liberty Outdoor Living</title>
+    <!--
+    Link connects another file to this page. rel= "stylesheet" says " this file is a stylesheet," meaning CSS (the file that holds colors, sizes and layout). href="styles.css" is the files name. Because it has not folder in front, the browser looks right next to this HTML file.
+    -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <!-- End of the information. Everything after this is the visible page.-->
+  <!-- 
+  The body holds everything the visitor actually sees: words, pictures, links and forms. Only one body per page.
+  -->
+  <body>
+    <!-- 
+    Header is a semantic tag. Semantic means "the stage name describes what it holds or the meaning/intent." header holds the top part of the page: the Logo and the menu.
+    Class="site-header" is a name tag we invent so CSS can find this exact box and style it. 
+    -->
+    <!--
+    <style>
+      *{
+      INTERNAL STYLESHEET
+      }
+
+    </style>
+    -->
+    <header class="site-header">
+      <!-- the a tag (short for "anchor") makes a link, something you click to go somewhere. href is the address it goes to; here it is your Home page file. The words between the tags are what the visitor clicks. class="Logo"-->
+      <a href="index.html" class="logo">Liberty Outdoor Living</a>
+      <!-- nav stands for navigation is a sematic tag that tells the browser and screen readers "this is the main menu of the site".
+       -->
+      <nav>
+        <!--
+        uL means "unordered list" a list with bullet points where the order does not matte menu are really just a list of links, so we use uL. CSS will later hide the bullets and Lay the links side by side.
+        -->
+        <ul class="nav-links">
+          <!-- li means list item one bullet i the list. Every Li must live inside a ul (or and ol). Inside this li is a link to index.html. class="actve" marks the page we are on right now, so CSS can highlight it
+           -->
+          <li><a href="index.html" class="active">Home</a></li>
+          <!--Another list item holding a link about.html. We have not build a page yet. -->
+          <li><a href="about.html">About</a></li>
+          <!-- Another list item holding a link to services.html. -->
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <!-- End of unordered list. -->
+      </nav>
+      <!-- End of navigation menu. -->
+    </header>
+    <!-- End of the top section of the page.-->
+
+    <!-- The main holds the main content of this page, the part that is different from page to page. The header and footer repeat pm every page ,aom does not-->
+    <main>
+      <!-- 
+      Section is a semantic tag that groups related content, like a chapter in a book.class="hero" names it. "Hero" is designer slang for the big welcome banner at the top of the page.
+       -->
+      <section class="hero">
+        <h1>Your Place for Everything Furniture and Landscape</h1>
+        <!-- A paragraph, Inside it strong words as important (it shows bold), and em marks words with emphasis (it shows slanted, called italics). They sit INSIDE the sentence, so they do not start a new line.-->
+        <p>
+          A <strong>veteran-owned </strong>shop tha helps you build an outdoor
+          space you will<em> love</em> coming home to.
+        </p>
+        <!-- A link to the services page. class="btn" is a name tag CSS will use to make this link look like a button. Rule of thumb: a link takes you somewhere; a real button does something-->
+        <a href="contact.html" class="btn">Contact Us</a>
+      </section>
+      <!--End of the hero banner-->
+      <!--A new section. class="content" is a name tag we will reuse on every page for normal content areas, so they all get the some width and spacing from one CSS rule-->
+      <section class="content">
+        <!--h2 is a second-level heading, a sub-title under the h1. It shows a little smaller.-->
+        <h2>Why Shop With Us?</h2>
+        <!--A normal paragraph of text.-->
+        <p>
+          Every piece we sell is built to handle sun, rain, and backyard
+          barbecues.
+        </p>
+        <!--
+        Another unordered (bulleted) list. class=""
+        -->
+        <ul class="feature-list">
+          <li>Hand-picked patio furniture</li>
+          <li>Free design help from our team</li>
+          <li>Local delivery and setup</li>
+        </ul>
+        <!-- END of the list. -->
+        <!-- 
+        Two links inside one sentence. href="#hours" starts with # (pound sign), which means to jump to that part of THIS page whose id is hours. The second link goes to another website; a full address starting with https:// is called an absolute link. 
+        rel describes how the other page is related to ours; rel="noopener" is a safety setting that goes with target="_blank". hreflang="en" tells the browser the linked page is in English
+        -->
+        <p>
+          Questions? <a href="#hours">Jump to our store hours</a> or
+          <a
+            href="https://www.google.com/maps"
+            targets="_blank"
+            rel="noopener"
+            hreflang="en"
+            >find us on the map</a
+          >.
+        </p>
+      </section>
+      <!--END of this section. -->
+
+      <!-- id="hours" gives this section a one of a kind name. The #hours link above jumps here.
+       A class can be used many times an id must be used only once per page.
+       -->
+
+      <section id="hours" class="content">
+        <!-- The heading for this section.-->
+        <h2>Store hours</h2>
+        <!--br mean "break: it forces the next words onto a new line, like pressing Enter. br has no closing tag because it holds nothing. Tags like this are called empty or (void) tags"
+        -->
+        <p>Monday to Saturday: 9 AM to 6 PM<br />Sunday: Closed</p>
+      </section>
+      <!-- End of the hours section. -->
+    </main>
+    <!--End of the main content. -->
+
+    <!--
+    footer is sematic for the bottom strip of page; copyright, small print, and contact details.
+    -->
+    <footer class="site-footer">
+      <!--
+      p means paragraph, a block of normal text. &copy; is a special code (called an entity) that the browser turns into the copyright symbol. Codes like this start with "&" amd emd with ";".
+      -->
+      <p>&copy; 2026 Liberty Outdoor Living. A veteran-owned business.</p>
+    </footer>
+  </body>
+</html>
